@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Store · DataValley</title>
+  <link rel="stylesheet" href="bootstrap.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="common.js"></script>
+  <script defer src="index.js"></script>
+</head>
+<body>
+<header><div class="container between">
+  <a class="brand" href="/">
+    <svg width="36" height="40" viewBox="0 0 36 40" aria-hidden="true">
+      <path d="M10 15V10a8 8 0 0 1 16 0v5" fill="none" stroke="#ff912d" stroke-width="4"/>
+      <path fill="#174fe1" d="M3 11H33L36 34Q36 39 31 39H5Q0 39 0 34Z"/>
+      <path d="m11 21 7 8 7-8" fill="none" stroke="white" stroke-width="4"/>
+    </svg>DataValley<span>Store</span>
+  </a>
+  <nav id="nav"></nav>
+</div></header>
+<main class="container">
+<p id="error" role="alert"></p>
+<section id="auth" hidden>
+  <div class="art" aria-hidden="true">
+    <div class="orbit"><img src="images/headphones.svg" alt=""></div>
+    <img class="tile mouse" src="images/mouse.svg" alt="">
+    <img class="tile keys" src="images/keyboard.svg" alt="">
+    <span class="spark">✦</span><span class="star">✦</span>
+  </div>
+  <form id="login">
+    <div class="switch"><button type="button" class="active">Sign in</button><button type="button">Register</button></div>
+    <h1>Welcome back</h1>
+    <label hidden>Full name<input name="name" class="form-control" maxlength="100" autocomplete="name"></label>
+    <label>Email address<input name="email" class="form-control" type="email" autocomplete="username" required></label>
+    <label>Password<input name="password" class="form-control" type="password" autocomplete="current-password" required></label>
+    <p id="loginError" role="alert"></p>
+    <button class="btn btn-primary w-100">Sign in</button>
+  </form>
+</section>
+<section id="store" hidden>
+  <div><h1>Accessories</h1><div id="catalog"></div></div>
+  <aside>
+    <h2>Your cart <span id="count"></span></h2>
+    <div id="lines"></div>
+    <div class="between total">Total <strong id="total"></strong></div>
+    <label><input type="checkbox" id="decline"> Simulate payment failure</label>
+    <p role="alert" id="cartError"></p>
+    <button class="btn btn-primary w-100" id="place">Place order</button>
+  </aside>
+</section>
+</main>
+</body>
+</html>
